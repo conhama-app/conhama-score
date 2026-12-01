@@ -1,0 +1,13 @@
+{
+  "name": "@conhama/score-public",
+  "version": "2026.11.1",
+  "description": "Le calcul du score des résultats de CONHAMA, autonome et rejouable (méthode RN1-2026.11-v1.1).",
+  "license": "EUPL-1.2",
+  "type": "module",
+  "exports": "./src/score.ts",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "test": "node --test tests/score.test.ts",
+    "test:python": "python -m unittest discover -s python -p \"test_*.py\""
+  }
+}

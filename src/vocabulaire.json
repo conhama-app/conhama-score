@@ -1,0 +1,259 @@
+{
+  "version": "2026.11-v1",
+  "groupes": [
+    [
+      "bilan carbone",
+      "bilan GES",
+      "GES",
+      "gaz à effet de serre",
+      "empreinte carbone",
+      "bilan d'émissions",
+      "BEGES",
+      "carbon footprint",
+      "GHG",
+      "greenhouse gas"
+    ],
+    [
+      "réemploi",
+      "réutilisation",
+      "seconde main",
+      "reuse"
+    ],
+    [
+      "isolation",
+      "isolation thermique",
+      "rénovation énergétique",
+      "insulation",
+      "energy retrofit"
+    ],
+    [
+      "recyclage",
+      "recyclé",
+      "valorisation matière",
+      "recycling",
+      "recycled"
+    ],
+    [
+      "méthanisation",
+      "biogaz",
+      "biométhane",
+      "digestion anaérobie",
+      "anaerobic digestion",
+      "biogas"
+    ],
+    [
+      "photovoltaïque",
+      "panneaux solaires",
+      "solaire photovoltaïque",
+      "photovoltaic",
+      "solar panels"
+    ],
+    [
+      "éolien",
+      "éolienne",
+      "wind power",
+      "wind turbine"
+    ],
+    [
+      "géothermie",
+      "géothermique",
+      "geothermal"
+    ],
+    [
+      "chaleur renouvelable",
+      "réseau de chaleur",
+      "chauffage urbain",
+      "district heating",
+      "renewable heat"
+    ],
+    [
+      "économie circulaire",
+      "circular economy"
+    ],
+    [
+      "analyse de cycle de vie",
+      "ACV",
+      "LCA",
+      "life cycle assessment"
+    ],
+    [
+      "écoconception",
+      "éco-conception",
+      "ecodesign",
+      "eco-design"
+    ],
+    [
+      "CSRD",
+      "ESRS",
+      "reporting de durabilité",
+      "sustainability reporting"
+    ],
+    [
+      "RSE",
+      "responsabilité sociétale",
+      "CSR",
+      "corporate social responsibility"
+    ],
+    [
+      "borne de recharge",
+      "IRVE",
+      "recharge électrique",
+      "EV charging",
+      "charging station"
+    ],
+    [
+      "hydrogène",
+      "hydrogen"
+    ],
+    [
+      "biodiversité",
+      "biodiversity"
+    ],
+    [
+      "traitement de l'eau",
+      "épuration",
+      "water treatment"
+    ],
+    [
+      "biodéchets",
+      "biodéchet",
+      "compostage",
+      "compost",
+      "organic waste"
+    ],
+    [
+      "efficacité énergétique",
+      "performance énergétique",
+      "energy efficiency"
+    ],
+    [
+      "audit énergétique",
+      "diagnostic énergétique",
+      "energy audit"
+    ],
+    [
+      "emballage",
+      "emballages",
+      "conditionnement",
+      "packaging"
+    ],
+    [
+      "bois énergie",
+      "biomasse",
+      "chaufferie bois",
+      "biomass"
+    ],
+    [
+      "décarbonation",
+      "décarboner",
+      "bas carbone",
+      "decarbonisation",
+      "decarbonization",
+      "low carbon"
+    ],
+    [
+      "dépollution",
+      "sites et sols pollués",
+      "remediation",
+      "soil remediation"
+    ],
+    [
+      "agroécologie",
+      "agroecology"
+    ],
+    [
+      "pompe à chaleur",
+      "pompes à chaleur",
+      "heat pump"
+    ],
+    [
+      "matériaux biosourcés",
+      "biosourcé",
+      "biosourcés",
+      "bio-based",
+      "biobased"
+    ],
+    [
+      "conseil",
+      "consultant",
+      "cabinet de conseil",
+      "consulting",
+      "consultancy"
+    ],
+    [
+      "bureau d'études",
+      "bureau d'étude",
+      "ingénierie",
+      "engineering"
+    ],
+    [
+      "qualité de l'air",
+      "pollution de l'air",
+      "air quality"
+    ],
+    [
+      "économie sociale et solidaire",
+      "ESS",
+      "social economy"
+    ],
+    [
+      "insertion par l'activité économique",
+      "IAE",
+      "insertion professionnelle",
+      "work integration"
+    ],
+    [
+      "achats responsables",
+      "achats durables",
+      "achat responsable",
+      "sustainable procurement"
+    ],
+    [
+      "subvention",
+      "aide publique",
+      "financement public",
+      "grant",
+      "public funding"
+    ],
+    [
+      "tri",
+      "tri sélectif",
+      "sorting"
+    ],
+    [
+      "réparation",
+      "repair"
+    ],
+    [
+      "reconditionnement",
+      "reconditionné",
+      "refurbishment",
+      "refurbished"
+    ],
+    [
+      "zéro déchet",
+      "zero waste"
+    ],
+    [
+      "énergies renouvelables",
+      "énergie renouvelable",
+      "EnR",
+      "renewable energy"
+    ],
+    [
+      "stockage d'énergie",
+      "stockage de l'énergie",
+      "energy storage"
+    ],
+    [
+      "numérique responsable",
+      "sobriété numérique",
+      "green IT"
+    ],
+    [
+      "mobilité durable",
+      "mobilité décarbonée",
+      "sustainable mobility"
+    ]
+  ]
+}
