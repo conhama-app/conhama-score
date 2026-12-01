@@ -2,7 +2,7 @@
 
 Ce dépôt contient le calcul du score qui ordonne les résultats de [CONHAMA](https://conhama.com), et rien d'autre : pas de donnée de personne, pas de compte, pas de réseau. Il rend, pour une question et une liste de fiches, exactement le classement que le site rend.
 
-- Méthode : `RN1-2026.11-v1.1`, publiée sur [conhama.com/fr/methode](https://conhama.com/fr/methode).
+- Méthode : `RN1-2026.11-v1.1`, publiée sur [conhama.com/fr/methode](https://conhama.com/fr/methode). Vocabulaire de recherche : version inscrite dans `src/vocabulaire.json` (depuis `2026.12-v1`, un mot de la question au pluriel trouve aussi son singulier en mot entier).
 - Empreinte de la méthode (SHA-256 de la chaîne canonique) : voir `jeu/empreinte.json`. Elle est horodatée par un tiers (OpenTimestamps, fichier `jeu/empreinte.json.ots`) et figure, pour chaque version, dans une étiquette de ce dépôt.
 - Licence : EUPL 1.2 (fichier `LICENCE`).
 
@@ -32,7 +32,7 @@ node src/rejouer.ts jeu/cas.json 0
 Vérifier l'empreinte publiée sur la page Méthode :
 
 ```
-node -e "import('./src/score.ts').then((m) => console.log(m.empreinteMethode()))"
+node -e "import('./src/score.ts').then((m) => process.stdout.write(m.empreinteMethode() + '\n'))"
 ```
 
 ## Ce que le score lit, et ce qu'il ne lit jamais

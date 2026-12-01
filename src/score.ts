@@ -243,8 +243,21 @@ export function concepts(requete: string): readonly Concept[] {
   return sortie;
 }
 
+/** Le singulier d'un mot de la question (« batteries », « panneaux », « eaux »), lu en mot entier. */
+export function singulier(mot: string): string | null {
+  if (mot.length < 4 || /\d/.test(mot)) return null;
+  if (mot.endsWith("x") || (mot.endsWith("s") && !mot.endsWith("ss"))) return mot.slice(0, -1);
+  return null;
+}
+
+function motTrouve(texte: string, mot: string): boolean {
+  if (commenceUnMot(texte, mot)) return true;
+  const s = singulier(mot);
+  return s !== null && motEntier(texte, s);
+}
+
 function formeTrouvee(texte: string, mots: readonly string[], duVocabulaire: boolean): boolean {
-  return mots.every((mot) => (duVocabulaire && mot.length <= 3 ? motEntier(texte, mot) : commenceUnMot(texte, mot)));
+  return mots.every((mot) => (duVocabulaire && mot.length <= 3 ? motEntier(texte, mot) : motTrouve(texte, mot)));
 }
 
 /** L'écho d'un concept : null s'il n'y en a aucun, "" si la forme de la question répond, sinon le synonyme. */

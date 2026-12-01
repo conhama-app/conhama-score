@@ -163,8 +163,24 @@ def concepts(requete: str) -> list[dict[str, Any]]:
     return sortie
 
 
+def singulier(mot: str) -> str | None:
+    """Le singulier d'un mot de la question (« batteries », « panneaux », « eaux »), lu en mot entier."""
+    if len(mot) < 4 or re.search(r"[0-9]", mot):
+        return None
+    if mot.endswith("x") or (mot.endswith("s") and not mot.endswith("ss")):
+        return mot[:-1]
+    return None
+
+
+def _mot_trouve(texte: str, mot: str) -> bool:
+    if commence_un_mot(texte, mot):
+        return True
+    s = singulier(mot)
+    return s is not None and _mot_entier(texte, s)
+
+
 def _forme_trouvee(texte: str, mots: list[str], du_vocabulaire: bool) -> bool:
-    return all(_mot_entier(texte, m) if du_vocabulaire and len(m) <= 3 else commence_un_mot(texte, m) for m in mots)
+    return all(_mot_entier(texte, m) if du_vocabulaire and len(m) <= 3 else _mot_trouve(texte, m) for m in mots)
 
 
 def echo_du_concept(texte: str, concept: dict[str, Any]) -> str | None:

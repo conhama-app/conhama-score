@@ -1,5 +1,5 @@
 {
   "version": "2026.11-v1.1",
-  "chaineCanonique": "version=2026.11-v1.1;criteres=capacite:0.1100|compatibilite:0.0800|competences:0.1800|disponibilite:0.0900|experience:0.0800|localisation:0.1400|references:0.0900|secteur:0.1200|technologie:0.1100;preuve=atteste_tiers:0.0500|declare:0.0100|source_publique:0.0300|utilise_documente:0.0600;preuve-au-critere-touche=oui;collaboration-confirmee=0.0500;correspondance-directe=0.0400;plafond=1.0000;departage=fmix32(fnv1a64(version|question-normalisee|identifiant));vocabulaire=2026.11-v1:2ab9961a9b9d2e136f2bacff84417da2b24035b1855ae3ab2ce068280bdfdf86",
-  "empreinte": "54962ba50c3aa3f0d9430df44eb25a089c9057f1019c744eb224dded2bb00cbf"
+  "chaineCanonique": "version=2026.11-v1.1;criteres=capacite:0.1100|compatibilite:0.0800|competences:0.1800|disponibilite:0.0900|experience:0.0800|localisation:0.1400|references:0.0900|secteur:0.1200|technologie:0.1100;preuve=atteste_tiers:0.0500|declare:0.0100|source_publique:0.0300|utilise_documente:0.0600;preuve-au-critere-touche=oui;collaboration-confirmee=0.0500;correspondance-directe=0.0400;plafond=1.0000;departage=fmix32(fnv1a64(version|question-normalisee|identifiant));vocabulaire=2026.12-v1:2ab9961a9b9d2e136f2bacff84417da2b24035b1855ae3ab2ce068280bdfdf86",
+  "empreinte": "f53b2766fa698f3de93a72244d33d02374655bb17e6f33328f7d7f832a5007cc"
 }

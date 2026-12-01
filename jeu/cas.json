@@ -51918,20 +51918,20 @@
      ]
     },
     {
-     "idResultat": "proj:proj:ademe:23IFD0479",
+     "idResultat": "proj:proj:ademe:2466D2154",
      "onglet": "projets",
      "libelle": {
-      "fr": "Réalisation d'une unité de recyclage de batteries à Sarcelles.",
-      "en": "Réalisation d'une unité de recyclage de batteries à Sarcelles."
+      "fr": "Industrialisation d'une batterie de 1500Wh via des procédés de fabrication garantissant un vieillissement homogène des différentes cellules et un suivi sur…",
+      "en": "Industrialisation d'une batterie de 1500Wh via des procédés de fabrication garantissant un vieillissement homogène des différentes cellules et un suivi sur…"
      },
      "resume": {
-      "fr": "Projet porté par Paprec D3E, aidé par l'ADEME (convention de 2023), dispositif « Fonds Économie Circulaire - ORMAT 2023 (Objectif Recyclage MATières) - Relèves 2 et 3 ».",
-      "en": "Project led by Paprec D3E, supported by ADEME (agreement of 2023)."
+      "fr": "Projet porté par Batconnect, aidé par l'ADEME (convention de 2025), dispositif « Industrie des Véhicules Intermédiaires (eXtrême Défi) ».",
+      "en": "Project led by Batconnect, supported by ADEME (agreement of 2025)."
      },
-     "identifiantOfficiel": "SIREN:432764140",
-     "commune": "Paris",
-     "departement": "75",
-     "codeSecteurRg13": "SECT-NACE-E38-31",
+     "identifiantOfficiel": "SIREN:852462688",
+     "commune": "Cugnaux",
+     "departement": "31",
+     "codeSecteurRg13": "SECT-NACE-M71-12",
      "codesCompetencesRg13": [],
      "niveauPreuveRg2": "source_publique",
      "preuvesCriteres": [
@@ -51939,35 +51939,44 @@
        "critere": "experience",
        "motsClesDeclencheurs": [
         "ademe",
-        "unite",
-        "recyclage",
-        "batteries",
-        "sarcelles",
-        "fonds",
-        "economie",
-        "circulaire",
-        "ormat",
-        "objectif",
-        "matieres",
-        "releves"
+        "industrialisation",
+        "batterie",
+        "1500wh",
+        "procedes",
+        "fabrication",
+        "garantissant",
+        "vieillissement",
+        "homogene",
+        "differentes",
+        "cellules",
+        "suivi",
+        "toute",
+        "duree",
+        "industrie",
+        "vehicules",
+        "intermediaires",
+        "extreme",
+        "defi"
        ],
        "valeurObservee": {
-        "fr": "Décision d'aide 23IFD0479, convention du 26/09/2023",
-        "en": "Aid decision 23IFD0479, agreement of 2023-09-26"
+        "fr": "Décision d'aide 2466D2154, convention du 23/09/2025",
+        "en": "Aid decision 2466D2154, agreement of 2025-09-23"
        }
       },
       {
        "critere": "localisation",
        "motsClesDeclencheurs": [
-        "75",
-        "paris",
-        "idf",
-        "ile-de-france",
-        "francilien"
+        "31",
+        "cugnaux",
+        "haute",
+        "garonne",
+        "occitanie",
+        "languedoc-roussillon",
+        "midi-pyrenees"
        ],
        "valeurObservee": {
-        "fr": "Établissement à Paris, Paris (75)",
-        "en": "Facility in Paris, Paris (75)"
+        "fr": "Établissement à Cugnaux, Haute-Garonne (31)",
+        "en": "Facility in Cugnaux, Haute-Garonne (31)"
        }
       }
      ]
@@ -52078,6 +52087,66 @@
        "valeurObservee": {
         "fr": "Établissement à Vincennes, Val-de-Marne (94)",
         "en": "Facility in Vincennes, Val-de-Marne (94)"
+       }
+      }
+     ]
+    },
+    {
+     "idResultat": "proj:proj:ademe:24NOD0230",
+     "onglet": "projets",
+     "libelle": {
+      "fr": "Etude sur le développement de packs batterie réutilisables et reconditionnables pour aspirateurs dorsaux - Le Houlme (76)",
+      "en": "Etude sur le développement de packs batterie réutilisables et reconditionnables pour aspirateurs dorsaux - Le Houlme (76)"
+     },
+     "resume": {
+      "fr": "Projet porté par Euro Steam, aidé par l'ADEME (convention de 2024), dispositif « Fonds Économie Circulaire - ORMAT 2024 (Objectif Recyclage MATières) ».",
+      "en": "Project led by Euro Steam, supported by ADEME (agreement of 2024)."
+     },
+     "identifiantOfficiel": "SIREN:313525750",
+     "commune": "Le Houlme",
+     "departement": "76",
+     "codeSecteurRg13": "SECT-NACE-G46-69",
+     "codesCompetencesRg13": [],
+     "niveauPreuveRg2": "source_publique",
+     "preuvesCriteres": [
+      {
+       "critere": "experience",
+       "motsClesDeclencheurs": [
+        "ademe",
+        "developpement",
+        "packs",
+        "batterie",
+        "reutilisables",
+        "reconditionnables",
+        "aspirateurs",
+        "dorsaux",
+        "houlme",
+        "fonds",
+        "economie",
+        "circulaire",
+        "ormat",
+        "objectif",
+        "recyclage",
+        "matieres"
+       ],
+       "valeurObservee": {
+        "fr": "Décision d'aide 24NOD0230, convention du 05/11/2024",
+        "en": "Aid decision 24NOD0230, agreement of 2024-11-05"
+       }
+      },
+      {
+       "critere": "localisation",
+       "motsClesDeclencheurs": [
+        "76",
+        "houlme",
+        "seine",
+        "maritime",
+        "normandie",
+        "normand"
+       ],
+       "valeurObservee": {
+        "fr": "Établissement à Le Houlme, Seine-Maritime (76)",
+        "en": "Facility in Le Houlme, Seine-Maritime (76)"
        }
       }
      ]
@@ -52263,63 +52332,6 @@
        "valeurObservee": {
         "fr": "Établissement à Bar-le-Duc, Meuse (55)",
         "en": "Facility in Bar-le-Duc, Meuse (55)"
-       }
-      }
-     ]
-    },
-    {
-     "idResultat": "proj:proj:ademe:25IFD0704",
-     "onglet": "projets",
-     "libelle": {
-      "fr": "Création d'un double centre de régénération de batteries.",
-      "en": "Création d'un double centre de régénération de batteries."
-     },
-     "resume": {
-      "fr": "Projet porté par Be Energy, aidé par l'ADEME (convention de 2026), dispositif « Fonds Économie Circulaire - ORMAT 2025 (Objectif Recyclage MATières) ».",
-      "en": "Project led by Be Energy, supported by ADEME (agreement of 2026)."
-     },
-     "identifiantOfficiel": "SIREN:799666367",
-     "commune": "Avignon",
-     "departement": "84",
-     "codeSecteurRg13": "SECT-NACE-G46-19",
-     "codesCompetencesRg13": [],
-     "niveauPreuveRg2": "source_publique",
-     "preuvesCriteres": [
-      {
-       "critere": "experience",
-       "motsClesDeclencheurs": [
-        "ademe",
-        "creation",
-        "double",
-        "centre",
-        "regeneration",
-        "batteries",
-        "fonds",
-        "economie",
-        "circulaire",
-        "ormat",
-        "objectif",
-        "recyclage",
-        "matieres"
-       ],
-       "valeurObservee": {
-        "fr": "Décision d'aide 25IFD0704, convention du 22/09/2026",
-        "en": "Aid decision 25IFD0704, agreement of 2026-09-22"
-       }
-      },
-      {
-       "critere": "localisation",
-       "motsClesDeclencheurs": [
-        "84",
-        "avignon",
-        "vaucluse",
-        "provence-alpes-cote-d-azur",
-        "paca",
-        "provence"
-       ],
-       "valeurObservee": {
-        "fr": "Établissement à Avignon, Vaucluse (84)",
-        "en": "Facility in Avignon, Vaucluse (84)"
        }
       }
      ]
@@ -52546,12 +52558,12 @@
       "score": 0.46
      },
      {
-      "idResultat": "act:org:siren:844116756",
+      "idResultat": "act:org:siren:933570350",
       "score": 0.46
      },
      {
-      "idResultat": "act:org:siren:933570350",
-      "score": 0.42
+      "idResultat": "act:org:siren:844116756",
+      "score": 0.46
      },
      {
       "idResultat": "act:org:siren:393008206",
@@ -52569,6 +52581,10 @@
     "projets": [
      {
       "idResultat": "proj:proj:ademe:26COD0156",
+      "score": 0.33
+     },
+     {
+      "idResultat": "proj:proj:ademe:24NOD0230",
       "score": 0.33
      },
      {
@@ -52604,6 +52620,10 @@
       "score": 0.33
      },
      {
+      "idResultat": "proj:proj:ademe:2466D2154",
+      "score": 0.33
+     },
+     {
       "idResultat": "proj:proj:ademe:25RAD0349",
       "score": 0.33
      },
@@ -52617,14 +52637,6 @@
      },
      {
       "idResultat": "proj:proj:ademe:22PLD0408",
-      "score": 0.33
-     },
-     {
-      "idResultat": "proj:proj:ademe:25IFD0704",
-      "score": 0.33
-     },
-     {
-      "idResultat": "proj:proj:ademe:23IFD0479",
       "score": 0.33
      }
     ]
